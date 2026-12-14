@@ -1,0 +1,2 @@
+Enter sum of their ages: Alex's age = 2.5
+Bob's age = -2.5
